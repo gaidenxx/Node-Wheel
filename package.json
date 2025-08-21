@@ -1,0 +1,25 @@
+{
+  "name": "node-wheel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@gitlab.com/GaidenX/Node-Wheel.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://gitlab.com/GaidenX/Node-Wheel/issues"
+  },
+  "homepage": "https://gitlab.com/GaidenX/Node-Wheel#README",
+  "dependencies": {
+    "express": "^4.15.4",
+    "file-system": "^2.2.2",
+    "jsonfile": "^4.0.0"
+  }
+}
